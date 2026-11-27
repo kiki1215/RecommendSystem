@@ -1,0 +1,23 @@
+# Core Deep Learning & Recommender Systems
+# Lưu ý: TFRS hiện tương thích ổn định nhất với Keras 2 API.
+# Nếu cài đặt TensorFlow >= 2.16 (mặc định dùng Keras 3), BẮT BUỘC cài `tf-keras`
+# và thiết lập biến môi trường: TF_USE_LEGACY_KERAS=1 trước khi import tensorflow.
+tensorflow>=2.15.0,<2.18.0
+tf-keras>=2.15.0,<2.18.0
+tensorflow-recommenders>=0.7.3
+
+# Data Manipulation & Preprocessing
+numpy>=1.24.0,<2.0.0
+pandas>=2.1.0
+scikit-learn>=1.3.0
+
+# Serving Backend (FastAPI)
+fastapi>=0.110.0
+uvicorn[standard]>=0.28.0
+pydantic>=2.6.0
+pydantic-settings>=2.2.0
+
+# Utilities & Experiment Tracking
+pyyaml>=6.0.1
+tqdm>=4.66.0
+python-dotenv>=1.0.1
